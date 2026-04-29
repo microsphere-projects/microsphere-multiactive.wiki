@@ -19,7 +19,7 @@ public class DiscoveryClientServerList implements ServerList<DiscoveryClientServ
 ## Version Information
 
 - **Introduced in:** `DiscoveryClient`
-- **Current Project Version:** `0.2.0-SNAPSHOT`
+- **Current Project Version:** `0.2.1-SNAPSHOT`
 
 ## Version Compatibility
 
