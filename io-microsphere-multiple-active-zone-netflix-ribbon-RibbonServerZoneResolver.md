@@ -19,7 +19,7 @@ public class RibbonServerZoneResolver<T extends Server> implements ZoneResolver<
 ## Version Information
 
 - **Introduced in:** `ZoneResolver`
-- **Current Project Version:** `0.2.1-SNAPSHOT`
+- **Current Project Version:** `0.2.2-SNAPSHOT`
 
 ## Version Compatibility
 
