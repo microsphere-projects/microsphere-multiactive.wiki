@@ -19,7 +19,7 @@ public class ZonePreferenceServiceInstanceListSupplier extends DelegatingService
 ## Version Information
 
 - **Introduced in:** `org.springframework.cloud.loadbalancer.core.ZonePreferenceServiceInstanceListSupplier`
-- **Current Project Version:** `0.2.2-SNAPSHOT`
+- **Current Project Version:** `0.2.4-SNAPSHOT`
 
 ## Version Compatibility
 
