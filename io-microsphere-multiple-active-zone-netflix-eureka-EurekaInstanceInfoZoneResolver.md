@@ -19,7 +19,7 @@ public class EurekaInstanceInfoZoneResolver implements ZoneResolver<InstanceInfo
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.4-SNAPSHOT`
+- **Current Project Version:** `0.2.7-SNAPSHOT`
 
 ## Version Compatibility
 
