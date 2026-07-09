@@ -12,7 +12,7 @@ the zone.
 ### Declaration
 
 ```java
-public class ZoneAttachmentListener implements ApplicationListener<InstancePreRegisteredEvent>, ApplicationContextAware
+public class ZoneAttachmentListener implements ApplicationListener<RegistrationPreRegisteredEvent>, ApplicationContextAware
 ```
 
 **Author:** Mercy

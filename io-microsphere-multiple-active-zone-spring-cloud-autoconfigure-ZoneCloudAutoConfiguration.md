@@ -1,8 +1,8 @@
-# ZoneAutoConfiguration
+# ZoneCloudAutoConfiguration
 
 **Type:** `Class` | **Module:** `microsphere-multiactive-spring-cloud` | **Package:** `io.microsphere.multiple.active.zone.spring.cloud.autoconfigure` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-multiactive-spring-cloud/src/main/java/io/microsphere/multiple/active/zone/spring/cloud/autoconfigure/ZoneAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-cloud/src/main/java/io/microsphere/multiple/active/zone/spring/cloud/autoconfigure/ZoneAutoConfiguration.java)
+> **Source:** [`microsphere-multiactive-spring-cloud/src/main/java/io/microsphere/multiple/active/zone/spring/cloud/autoconfigure/ZoneCloudAutoConfiguration.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-cloud/src/main/java/io/microsphere/multiple/active/zone/spring/cloud/autoconfigure/ZoneCloudAutoConfiguration.java)
 
 ## Overview
 
@@ -11,7 +11,7 @@ Zone Auto-Configuration for Spring Cloud
 ### Declaration
 
 ```java
-public class ZoneAutoConfiguration
+public class ZoneCloudAutoConfiguration
 ```
 
 **Author:** Mercy
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.multiple.active.zone.spring.cloud.autoconfigure.ZoneAutoConfiguration;
+import io.microsphere.multiple.active.zone.spring.cloud.autoconfigure.ZoneCloudAutoConfiguration;
 ```
 
 ## API Reference

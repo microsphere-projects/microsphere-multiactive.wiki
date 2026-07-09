@@ -81,7 +81,7 @@ Welcome to the **Microsphere Multiactive** wiki! This documentation is auto-gene
 
 **`io.microsphere.multiple.active.zone.spring.cloud.autoconfigure`**
 
-- 📦 [ZoneAutoConfiguration](io-microsphere-multiple-active-zone-spring-cloud-autoconfigure-ZoneAutoConfiguration) - Class - Since 1.0.0
+- 📦 [ZoneCloudAutoConfiguration](io-microsphere-multiple-active-zone-spring-cloud-autoconfigure-ZoneCloudAutoConfiguration) - Class - Since 1.0.0
 
 **`io.microsphere.multiple.active.zone.spring.cloud.event`**
 

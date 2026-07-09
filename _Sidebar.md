@@ -46,5 +46,5 @@
 - [CustomizedLoadBalancerAutoConfiguration](io-microsphere-multiple-active-zone-spring-cloud-loadbalancer-CustomizedLoadBalancerAutoConfiguration)
 - [CustomizedLoadBalancerClientConfiguration](io-microsphere-multiple-active-zone-spring-cloud-loadbalancer-CustomizedLoadBalancerClientConfiguration)
 - [ZoneAttachmentListener](io-microsphere-multiple-active-zone-spring-cloud-event-ZoneAttachmentListener)
-- [ZoneAutoConfiguration](io-microsphere-multiple-active-zone-spring-cloud-autoconfigure-ZoneAutoConfiguration)
+- [ZoneCloudAutoConfiguration](io-microsphere-multiple-active-zone-spring-cloud-autoconfigure-ZoneCloudAutoConfiguration)
 - [ZonePreferenceServiceInstanceListSupplier](io-microsphere-multiple-active-zone-spring-cloud-loadbalancer-ZonePreferenceServiceInstanceListSupplier)
