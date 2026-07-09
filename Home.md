@@ -70,8 +70,8 @@ Welcome to the **Microsphere Multiactive** wiki! This documentation is auto-gene
 
 **`io.microsphere.multiple.active.zone.spring.boot.condition`**
 
-- 🏷️ [ConditionalOnEnabledZone](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnEnabledZone) - Annotation - Since 1.0.0
-- 🏷️ [ConditionalOnEnabledZone](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnEnabledZone) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnAvailabilityZoneAvailable](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnAvailabilityZoneAvailable) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnAvailabilityZoneEnabled](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnAvailabilityZoneEnabled) - Annotation - Since 1.0.0
 
 ### microsphere-multiactive-spring-cloud
 

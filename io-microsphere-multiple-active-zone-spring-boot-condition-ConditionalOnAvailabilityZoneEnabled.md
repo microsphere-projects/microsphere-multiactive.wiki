@@ -1,8 +1,8 @@
-# ConditionalOnEnabledZone
+# ConditionalOnAvailabilityZoneEnabled
 
 **Type:** `Annotation` | **Module:** `microsphere-multiactive-spring-boot` | **Package:** `io.microsphere.multiple.active.zone.spring.boot.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneAvailable.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneAvailable.java)
+> **Source:** [`microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneEnabled.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneEnabled.java)
 
 ## Overview
 
@@ -11,7 +11,7 @@
 ### Declaration
 
 ```java
-public @interface ConditionalOnEnabledZone
+public @interface ConditionalOnAvailabilityZoneEnabled
 ```
 
 **Author:** Mercy
@@ -50,7 +50,7 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.multiple.active.zone.spring.boot.condition.ConditionalOnEnabledZone;
+import io.microsphere.multiple.active.zone.spring.boot.condition.ConditionalOnAvailabilityZoneEnabled;
 ```
 
 ## See Also
