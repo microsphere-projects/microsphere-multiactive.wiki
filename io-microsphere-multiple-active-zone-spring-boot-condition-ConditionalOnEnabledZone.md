@@ -2,7 +2,7 @@
 
 **Type:** `Annotation` | **Module:** `microsphere-multiactive-spring-boot` | **Package:** `io.microsphere.multiple.active.zone.spring.boot.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnEnabledZone.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnEnabledZone.java)
+> **Source:** [`microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneAvailable.java`](https://github.com/microsphere-projects/microsphere-multiactive/blob/main/microsphere-multiactive-spring-boot/src/main/java/io/microsphere/multiple/active/zone/spring/boot/condition/ConditionalOnAvailabilityZoneAvailable.java)
 
 ## Overview
 

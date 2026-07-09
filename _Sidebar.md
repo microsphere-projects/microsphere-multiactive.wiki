@@ -37,6 +37,7 @@
 **multiactive-spring-boot**
 
 - [ConditionalOnEnabledZone](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnEnabledZone)
+- [ConditionalOnEnabledZone](io-microsphere-multiple-active-zone-spring-boot-condition-ConditionalOnEnabledZone)
 - [ZoneAutoConfiguration](io-microsphere-multiple-active-zone-spring-boot-autoconfigure-ZoneAutoConfiguration)
 
 **multiactive-spring-cloud**
