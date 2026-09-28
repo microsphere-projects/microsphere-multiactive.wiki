@@ -18,8 +18,8 @@ public class ZonePreferenceFilter<E>
 
 ## Version Information
 
-- **Introduced in:** `0.2.10-SNAPSHOT` (current)
-- **Current Project Version:** `0.2.10-SNAPSHOT`
+- **Introduced in:** `0.2.14-SNAPSHOT` (current)
+- **Current Project Version:** `0.2.14-SNAPSHOT`
 
 ## Version Compatibility
 
